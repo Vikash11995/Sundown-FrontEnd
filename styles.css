@@ -1,0 +1,774 @@
+@font-face {
+    font-family: 'med';
+    src: url('./NeueHaasDisplayMediu\ \(1\).ttf');
+}
+@font-face {
+    font-family: 'light';
+    src: url('NeueHaasDisplayLight.ttf');
+}
+@font-face {
+    font-family: 'rom';
+    src: url('NeueHaasDisplayRoman.ttf');
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "rom";
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    
+}
+#main{
+    position: relative;
+    z-index: 10;
+    /* background: #000; */
+}
+#page1 {
+    width: 100%;
+    min-height: 100vh;
+    background: #EFEAE3;
+    position: relative;
+    padding:2vw 2vw;
+/* overflow-x: hidden; */
+
+    
+}
+
+nav {
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6.5px 0;
+    z-index: 99; 
+}
+
+#nav-part2 h4 a {
+    color: #000000;
+    text-decoration: none;
+    position: relative;
+    z-index: 9;
+}
+
+#nav-part2 h4:hover a {
+    color: #fff;
+}
+
+#nav-part2 {
+    display: flex;
+    align-items: center;
+gap: 1vw;
+    position: relative;
+
+}
+
+#nav-part2 h4 {
+    font-weight: 600;
+    font-size: 18px;
+    color: #000;
+    border: 1px solid #917e78dc;
+    margin: 0 7px;
+    border-radius: 50px;
+    padding: 13px 21px;
+    position: relative;
+     overflow: hidden; 
+    transition: all ease 0.4s;
+}
+
+#nav-part2>h4::after {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    left: 0;
+    bottom: -100%;
+    border-radius: 50%;
+    transition: all ease-in 0.4s;
+}
+
+#nav-part2 h4:hover::after {
+    bottom: 0;
+    border-radius: 0;
+}
+
+
+#center {
+    top: 56px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    position: relative;
+    width: 100%;
+    height: 68vh;
+    padding: 0 0 69.66px;
+    border-bottom: 1px solid #BFBBB6;
+    padding-bottom: 9vh;
+}
+
+#left h3 {
+    width: 65%;
+    padding-left: 1vw;
+    font-size: 2vw;
+    line-height: 2.4vw;
+    font-family: 'med';
+}
+
+#right h1 {
+   font-size: 10vw;
+    text-align: end;
+    line-height: 82%;
+    padding-right: 1vw;
+    font-family: 'med';
+}
+#hero-shape{
+      width: 55vw;
+    height: 37vw;
+    position: absolute;
+    right: 0;
+    top: 83vh;
+}
+#hero1{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+      background: linear-gradient(#FE330A, #fe3116);
+    border-top-left-radius: 50%;
+    border-bottom-left-radius: 50%;
+    filter: blur(20px);
+}
+#hero2{
+        width: 30vw;
+    height: 30vw;
+    position: absolute;
+    filter: blur(25px);
+    background: linear-gradient(#FE330A, #fe4416);
+    border-radius: 50%;
+    animation-name: hero2;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+}
+#hero3{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #FE320A;
+    border-radius: 50% 0 0 50%;
+    filter: blur(20px);
+      
+
+}
+
+#page1 video{
+    position: relative;
+    width: 100%;
+    /* object-fit: cover; */
+border-radius: 27px;
+    margin-top: 20vh;
+}
+
+#page2{
+    width: 100%;
+    min-height: 100vh;
+    background: #EFEAE3;
+    position: relative;
+}
+/* moving text transitions */
+#moving-text{
+white-space: nowrap;
+    overflow-x: hidden;
+   padding-top: 12vh;
+   /* scrollbar-width:none; */
+}
+#moving-text::-webkit-scrollbar {
+    display: none;
+}
+#moving-text h1{
+    font-size: 9vw;
+    font-family: 'med';
+    color: #000;
+    display: inline-block;
+}
+.cont{
+    white-space: nowrap;
+    display: inline-block;
+     animation-name: moving-text;
+    animation-duration: 15s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+
+}
+.circle{
+    width: 5vw;    
+    height: 5vw;
+    background: #FE330A;
+    border-radius: 50%;
+    margin: 1vw 2vw;
+display: inline-block;
+}
+/* text likhne wali jagah jaha photo bhi h  */
+#page2-text{
+    width: 100%;
+    min-height: 75vh;
+    padding:0 6vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    margin-top: -10vh;
+    gap: 20px;
+}
+#page2-text h1{
+    position: relative;
+    font-weight: 900;
+    line-height: 4vw;
+font-size: 4.2vw;
+    font-family: 'med';
+    color: #000;
+    width: 63%;
+z-index: 10;
+}
+#page2-btm{
+        padding-top: 47vh;
+    padding-right: 1vw;
+    width: 23.5%;
+}
+#page2-btm img{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    margin-bottom: 3vw;
+    
+}
+#page2-btm p{
+    font-size: 1.3vw;
+    font-family: 'rom';
+    color: #000;
+    margin-bottom: 1vw;
+}
+
+#page2-shape{
+    width: 32vw;
+    height: 32vw;
+    position: absolute;
+    filter: blur(20px);
+    background: #ff9831;
+    border-radius: 50%;
+    top:48%;
+    left: 24%;
+    animation-name: skeew;
+    animation-duration: 5s;
+    animation-timing-function: ease-in;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    z-index: 9;
+
+}
+#page2-shape1{
+     width: 30vw;
+    height: 30vw;
+    position: absolute;
+    /* top: 10%;
+    left: 8%; */
+    filter: blur(25px);
+    background: linear-gradient(to top right, #FE330A, #e68123fb);
+    border-radius: 50%;
+/* position: absolute; */
+    
+}
+#page3{
+    width: 100%;
+    min-height: 100vh;
+    
+    background: #EFEAE3;
+    position: relative;
+}
+ #sec{
+    width: 100%;
+    height: 6vh;
+    /* display: inline-block; */
+    position: relative;
+    display: flex;
+    gap: 0.5vw;
+    padding: 0 2vw;
+    align-items: center;
+}
+#sec p{
+    font-size: 1.5vw;
+    font-family: 'rom';
+    color: #000000c7;
+    font-weight: 500;
+    padding: 0.2vw 1.5vw;
+    position: absolute;
+}
+#sec img{
+    width: 1vw;
+}
+#elem-cont{
+        /* padding: 2vw 0; */
+    position: relative;
+    cursor: pointer;
+    /* background: burlywood; */
+}
+.proj{
+    /* background: rebeccapurple; */
+    width: 100%;
+    display: flex;
+    padding: 0 2vw;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+.elem{
+        height: 6vw;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4vw 0px;
+    border-bottom: 1px solid rgb(207, 201, 201);
+    overflow: hidden;
+}
+.proj h1{
+    font-size: 3vw;
+    font-family: 'med';
+    /* color: #000; */
+    font-weight: bolder;
+    width: 60%;
+    position: relative;
+    z-index: 9;
+}
+#proj-right h4{
+    font-weight: 300;
+    font-size: 16px;
+}
+#proj-right p{
+    /* font-weight: 100; */
+    color: rgb(143, 140, 140);
+}
+#proj-right{
+    /* display: inline; */
+    /* margin-right: 100%; */
+    text-align: end;
+    z-index: 1;
+}
+.elem .overlay{
+width: 100%;
+height: 100%;
+background: orange;
+position: absolute;
+ top: -100%;
+transition: all ease-in 0.3s;
+}
+.elem:hover .overlay{
+    top: 0;
+    
+}
+#page3-button h4{
+    /* font-size:2vw; */
+    font-family: 'med';
+    font-weight: 600;
+    position: relative;
+border: 1px solid #917e78dc;
+padding: 1vw 2vw;
+    border-radius: 50px;
+overflow: hidden;
+margin: 0 7px;
+margin-top: 2vh;
+}
+#page3-button h4::after{
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    left: 0;
+    bottom: -100%;
+    border-radius: 50%;
+    transition: all ease-in 0.4s;
+}
+#page3-button h4:hover::after {
+    bottom: 0;
+    border-radius: 0;
+}
+  #page3-button{
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+padding: 3vw 2vw;
+
+}
+#page3-button a{
+    text-decoration: none;
+    color: #000;
+    position: relative;
+    z-index: 10;
+}
+#page3-button h4:hover a{
+    color: white;
+}
+#img-on-hover{
+     height: 26vw;
+    width: 20vw;
+   /* background: rebeccapurple; */
+   z-index: 99;
+   position: fixed;
+    top: 10%;
+    left: 50%;
+    border-radius: 15px;
+    display: none;
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    pointer-events: none;
+}
+/* animation things of css */
+@keyframes hero2 {
+   from {
+    transform: translate(-5%, 20%);
+}
+
+to {
+    transform: translate(33%, -10%);
+    
+}
+}
+/* footer section */
+footer{
+    width: 100%;
+    height: 100vh;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    z-index: -1;
+    bottom: 0%;
+    position: fixed;
+    /* color: #fff; */
+    align-items: flex-end;
+    justify-content: center;
+    color: #EFEAE3;
+}
+footer h1{
+    font-size: 23.5vw;
+    text-align: center;
+    /* justify-content: flex-end; */
+    font-family: med;
+    font-weight: 800;
+    
+}
+#page4 img{
+    object-fit: cover;
+}
+#page4{
+      min-height: 100vh;
+    width: 100%;
+    /* overflow: hidden; */
+    background-color: #EFEAE3;
+    padding: 3vw 0;
+    /* margin-bottom: 2px; */
+    margin-top: -2px;
+}
+#black-box {
+    height: 110vh;
+    margin: 0vw 2vw;
+    background-color: black;
+    border-radius: 21px;
+    display: flex;
+    align-items: center;
+}
+#black-box #tab-sec {
+    color: #EFEAE3;
+    display: flex;
+    flex-direction: column;
+    padding: 0 9vw;
+    gap: 14px;
+}
+#tabs {
+    position: relative;
+    border-left: 2px solid #504A45;
+    padding-left: 2vw;
+}
+#tab-sec h2 {
+    font-family: sun-mediu;
+    font-size: 4.5vw;
+    font-weight: bolder;
+    position: relative;
+    cursor: pointer;
+    color: #504A45;
+}
+#tabs h2 a {
+    position: relative;
+    text-decoration: none;
+}
+#black-box img {
+    width: 60%;
+    height: 100%;
+    background-size: cover;
+    border-radius: 21px;
+}
+#sec2 {
+    display: flex;
+    gap: 0.7vw;
+    padding: 8vw 6vw 0;
+    align-items: center;
+}
+#gol {
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background-color: #FE330A;
+}
+.swiper-wrapper{
+width: 100%;
+margin-left: -42%;
+} 
+.swiper {
+    width: 100%;
+    min-height: 35vh;
+    padding: 5vw 6vw;
+    padding-right: 6vw;
+    /* margin-left: -27vw; */
+    cursor: grab;
+    /* background-color: red; */
+}
+.swiper-slide p {
+    width: 79%;
+    color: #2a2929f4;
+    font-size: 1.1vw;
+}
+.swiper-slide {
+    text-align: center;
+    /* padding-left: 2vw; */
+    background: #EFEAE3;
+    padding: 1vw 2vw;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 25px;
+    border-left: 1px solid #a39e9783;
+    width: 20%;
+    /* background: red; */
+}
+.swiper-slide img {
+    display: inline-block;
+    position: relative;
+    width: 51%;
+    object-fit: cover;
+}
+/* for the biggest sundown */
+#page5{
+        
+    height: 130vh;
+width: 100%;
+}
+footer #foot-shape2{
+    position: absolute;
+    background-color: #fe330a;
+    filter: blur(50px);
+    right: -27%;
+    top: -27%;
+    width: 70%;
+    height: 90%;
+    animation-name: fshape2;
+    animation-timing-function: linear;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+footer #foot-shape1{
+    width: 90%;
+    height: 90%;
+    left: -20%;
+    top: -50%;
+    background: #fe3116;
+    position: absolute;
+    filter: blur(50px);
+      animation-name: fshape1;
+    animation-timing-function: linear;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+#footer-top{
+        display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6.2vw 5.7vw;
+    padding-bottom: 4vw;
+    z-index: 9;
+    width: 100%;
+}
+#footer-btm{
+    z-index: 9;
+    display: flex;
+    flex-direction: column;
+margin-bottom: 50px;
+/* justify-content: center; */
+    align-items: center;
+    width: 100%;
+    /* padding: 2vw 0; */
+    position: relative;
+}
+#social-icons p{
+font-size: 1.5vw;
+}
+#social-icons{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    padding: 0.5vw 5vw;
+    /* background: rgba(128, 128, 128, 0.201); */
+    /* margin-top: -4%; */
+    border-top: 1px solid #efeae354;
+    /* z-index: 11; */
+    /* gap:2vw; */
+}
+#social-i{
+    font-size: 2vw;
+    color: #EFEAE3;
+    cursor: pointer;
+   
+    width: 30%;
+    display: flex;
+    justify-content: space-evenly;
+}
+#foot-left{
+width: 63%;
+}
+#foot-rt p{
+font-size: 1.4vw;
+}
+#foot-rt{
+    width: 26%;
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+}
+#foot-left h2 a{
+/* width: 63%; */
+color: #EFEAE3;
+text-decoration: none;
+font-family: med;
+font-size: 2.1vw;
+}
+/* #foot-left h2:hover{
+    transform: translateX();
+} */
+#foot-rt input::placeholder{
+color: #efeae3c0;
+font-weight: 200;
+font-family: rom;
+}
+#foot-rt input{
+    background: transparent;
+    border: none;
+    width: 100%;
+    border-bottom:1px solid #efeae3c0 ;
+    font-size: 1.4vw;
+    padding-bottom: 5px;
+    cursor: pointer;
+    outline: none;
+    color: #EFEAE3;
+}
+@keyframes moving-text {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+    
+}
+@keyframes skeew {
+    from {
+        transform:translate(-5% ,10%) skew(0deg);
+    }
+    to {
+        transform:translate(5% ,-6%) skew(10deg);
+    }
+    
+}
+@keyframes fshape2 {
+    0%{
+        transform: rotate(30deg);
+    }
+    100%{
+        transform: rotate(45deg);
+    }
+}
+@keyframes fshape1{
+    0%{
+        transform: rotate(-10deg);
+    }
+    100%{
+        transform: rotate(-20deg);
+    }
+}
+#loader{
+    width: 100%;
+    height: 100%;
+    background: #000;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    transition: all ease-out 0.7s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#loader h1{
+    color: transparent;
+    font-size: 7vw;
+    position: absolute;
+    background: linear-gradient(to right,#FF9831, #FE330A);
+    background-clip: text;
+    opacity: 0;
+    animation-name: load;
+    animation-duration: 1s;
+    animation-delay: 1s;
+    /* animation-direction: linear; */
+    animation-timing-function: linear;
+}
+#loader h1:nth-child(2){
+animation-delay: 2s;
+}
+#loader h1:nth-child(3){
+animation-delay: 3s;
+}
+.container{
+    display: none;
+}
+@keyframes load {
+    0%{
+        opacity: 0;
+    }
+    10%{
+        opacity: 1;
+    }
+    80%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+    }
+}
+
+.active a{
+    color: #EFEAE3;
+    left: -2vw;
+}
+#mob-elem{
+    display: none;
+}
